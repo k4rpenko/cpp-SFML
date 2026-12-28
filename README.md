@@ -8,15 +8,17 @@
 ![Tiled](https://img.shields.io/badge/Tiled-TMX%20Map-6567CC)
 ![OpenAL](https://img.shields.io/badge/Audio-OpenAL-4B5563)
 
-2D Mario-inspired platformer written in **C++** with **SFML 2** (`1280×720`). Control an animated fox character across platforms, jump with gravity physics, collect coins before the timer expires, and play with footstep and coin pickup sound effects.
+2D Mario-inspired platformer written in **C++** with **SFML 2** (`1280×720`)
+
+Control an animated fox character across platforms, jump with gravity physics, collect coins before the timer expires, and play with footstep and coin pickup sound effects
 
 ## Features
 
-- **2D Platformer Physics** — gravity (`1000 px/s²`), jumping, ground/platform AABB collision detection (`CheckCollisions`), and screen-boundary clamping.
-- **Directional Sprite Animation** — multi-frame sprite sheet animations (`0.2 s` frame interval) for left, right, up, and down movement.
-- **Coins & Timer HUD** — randomized valid coin placement, live coin counter, custom `sf::Timer` countdown, and end-of-round restart loop.
-- **Audio Engine** — walking footsteps and coin collection sound effects via `SFML/Audio` + OpenAL.
-- **Tiled Map Support** — includes `map.tmx`, `map.xml`, and `tinyxml` parser sources.
+- **2D Platformer Physics** — gravity (`1000 px/s²`), jumping, ground/platform AABB collision detection (`CheckCollisions`), and screen-boundary clamping
+- **Directional Sprite Animation** — multi-frame sprite sheet animations (`0.2 s` frame interval) for left, right, up, and down movement
+- **Coins & Timer HUD** — randomized valid coin placement, live coin counter, custom `sf::Timer` countdown, and end-of-round restart loop
+- **Audio Engine** — walking footsteps and coin collection sound effects via `SFML/Audio` + OpenAL
+- **Tiled Map Support** — includes `map.tmx`, `map.xml`, and `tinyxml` parser sources
 
 ## Controls
 
@@ -44,6 +46,6 @@ cpp-SFML/
 
 ## Build & Run
 
-1. Open `Project_2/Project_2.sln` in **Visual Studio** (Windows, C++ desktop workload).
-2. Ensure SFML 2 include/lib paths are linked in project properties (required SFML 2 runtime DLLs and `openal32.dll` are already placed alongside the project sources).
-3. Select `Debug` or `Release` (`x64`) and press **F5** to build and launch.
+1. Open `Project_2/Project_2.sln` in **Visual Studio** (Windows, C++ desktop workload)
+2. Ensure SFML 2 include/lib paths are linked in project properties (required SFML 2 runtime DLLs and `openal32.dll` are already placed alongside the project sources)
+3. Select `Debug` or `Release` (`x64`) and press **F5** to build and launch
